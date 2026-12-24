@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>christmas audiocards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <h1>holiday postcards with audio</h1>
+    <h1>cuz you can't write postcards with audio irl</h1>
+    <button id="addBtn">+ send audio</button>
+  </div>
+
+
+
+
+  <div id="board"></div>
+
+  <div id="writePopup" class="popup hide">
+    <div class="popup-wrapper">
+      <button id="closeWrite" class="x-btn">X</button>
+
+
+
+      <form id="theForm" class="postcard large-card">
+        <div class="card-audio-box">
+          <label for="file" class="file-btn">choose audio</label>
+          <input type="file" id="file" accept="audio/*">
+          <div id="fileName">no file chosen</div>
+          <div id="infoText">shrunk to &lt;1MB</div>
+        </div>
+
+        <div class="stamp-area">
+          <img id="stampPreview" src="1.png" alt="stamp">
+
+          <div class="stamp-picker">
+            <button type="button" class="stamp-btn active" data-stamp="1.png">1</button>
+            <button type="button" class="stamp-btn" data-stamp="2.png">2</button>
+            <button type="button" class="stamp-btn" data-stamp="3.png">3</button>
+          </div>
+        </div>
+
+
+
+
+        <div class="address-area">
+          <input type="text" id="nameBox" class="card-name-input" placeholder="your name and audio title (optional)" maxlength="30" required>
+          <button type="submit" id="sendBtn" class="post-btn" disabled>send postcard (will be made public). Capped at 45 seconds of audio and heavily compressed. Make sure you have the rights to your upload.</button>
+          
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+
+
+
+  <div id="readPopup" class="popup hide">
+    <div class="popup-wrapper">
+      <button id="closeRead" class="x-btn">X</button>
+
+      <div class="postcard large-card">
+        <div class="card-audio-box">
+          <canvas id="canvas"></canvas>
+          <audio id="audio" controls></audio>
+        </div>
+        <img id="bigStamp" class="card-stamp" src="1.png" alt="stamp">
+        <div id="bigName" class="card-who"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

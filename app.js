@@ -253,7 +253,7 @@ onSnapshot(q, (snap) => {
 
     card.onclick = () => {
       document.getElementById("bigStamp").src = stampFile;
-      document.getElementById("bigName").innerText = "From: " + note.author;
+      document.getElementById("bigName").innerText = note.author;
       readPopup.classList.remove("hide");
       resize();
       audio.src = note.audio;

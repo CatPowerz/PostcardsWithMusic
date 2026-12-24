@@ -32,7 +32,7 @@ const ctx = canvas.getContext("2d");
 
 
 let selectedStamp = "1.png";
-let sound = "";
+let sound = "music.wav";
 let seconds = 0;
 
 let audioCtx;
@@ -199,9 +199,10 @@ theForm.onsubmit = async (e) => {
     });
 
     theForm.reset();
-    sound = "";
-    fileName.innerText = "no file chosen";
-    infoText.innerText = "shrunk to <1MB";
+    sound = "music.wav";
+    seconds = 0;
+    fileName.innerText = "music.wav (default)";
+    infoText.innerText = "optional, shrunk to <1MB";
     selectedStamp = "1.png";
     stampPreview.src = "1.png";
 
@@ -214,6 +215,7 @@ theForm.onsubmit = async (e) => {
     alert("failed to save postcard");
   }
 
+  sendBtn.disabled = false;
   sendBtn.innerText = "send postcard (will be made public)";
 };
 
@@ -234,7 +236,7 @@ onSnapshot(q, (snap) => {
 
     const p = document.createElement("p");
     p.className = "card-msg";
-    p.innerText = "play audio (" + (note.seconds || "?") + "s)";
+    p.innerText = note.seconds ? "play audio (" + note.seconds + "s)" : "play music.wav";
 
     const img = document.createElement("img");
     img.className = "card-stamp";
@@ -243,7 +245,7 @@ onSnapshot(q, (snap) => {
 
     const whoDiv = document.createElement("div");
     whoDiv.className = "card-who";
-    whoDiv.innerText = note.author;
+    whoDiv.innerText = "From: " + note.author;
 
     card.appendChild(p);
     card.appendChild(img);

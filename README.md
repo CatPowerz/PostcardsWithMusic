@@ -6,6 +6,7 @@ As long as you have the rights to your music, upload te soundtrack and the app w
 ## Pure HTML/CSS/JS, no frameworks!
 
 Added music.wav for people who do not have a soundtrack. Please note that you're free to upload it to my website, but please do not spread it and call it your own. That's called plagiarism.
+If you do not upload anything, "music.wav" will be picked automatically. That is the only track that will not be compressed or cut.
 
 ## Combines day 7 and 8 from Advent
 Combining "Make a decorate my tree app" (where I freely built a postcard website) and the audio visualiser.

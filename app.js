@@ -245,7 +245,7 @@ onSnapshot(q, (snap) => {
 
     const whoDiv = document.createElement("div");
     whoDiv.className = "card-who";
-    whoDiv.innerText = "From: " + note.author;
+    whoDiv.innerText = note.author;
 
     card.appendChild(p);
     card.appendChild(img);

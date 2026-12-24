@@ -11,7 +11,7 @@ If you do not upload anything, "music.wav" will be picked automatically. That is
 ## Combines day 7 and 8 from Advent
 Combining "Make a decorate my tree app" (where I freely built a postcard website) and the audio visualiser.
 Both are already online.
-https://christmasnotes.netlify.app for text-version of day 7.
-https://catpowerz.github.io/audiovisualiser for pale audio visualiser.
+https://christmasnote.netlify.app/ for text-version of day 7.
+https://catpowerz.github.io/AudioVisualiser/ for pale audio visualiser.
 
 ## Website online at https://catpowerz.github.io/PostcardsWithMusic/

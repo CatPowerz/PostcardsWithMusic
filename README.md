@@ -13,4 +13,4 @@ Both are already online.
 https://christmasnotes.netlify.app for text-version of day 7.
 https://catpowerz.github.io/audiovisualiser for pale audio visualiser.
 
-## Website online at https://catpowerz.github.io/musiccards
+## Website online at https://catpowerz.github.io/PostcardsWithMusic/
